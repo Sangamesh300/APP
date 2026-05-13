@@ -9,7 +9,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import com.example.santeprice.ui.LoginScreen
 import com.example.santeprice.ui.MainScreen
-import com.example.santeprice.ui.SantePriceTheme
+import com.example.santeprice.ui.theme.SantePriceTheme
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
